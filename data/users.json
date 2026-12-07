@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-06",
-  "userCount": 1636,
+  "userCount": 1638,
   "users": {
     "kazino": {
       "avatar": "97dea0d669a7d8a4d519f83c97f0a4c4.png",
@@ -105,7 +105,7 @@
       "lastSeen": "2026-12-06",
       "lastAppearance": {
         "game": "castle-fireworks",
-        "rank": 3,
+        "rank": 1,
         "date": "2026-12-06"
       },
       "games": {
@@ -754,11 +754,11 @@
       }
     },
     "tizzi": {
-      "avatar": "3eb555039a2080200778ffad4653a9c5.png",
+      "avatar": "08bc358102fa04a460740740b1dd9943.png",
       "lastSeen": "2026-12-06",
       "lastAppearance": {
         "game": "pirates",
-        "rank": 9,
+        "rank": 1,
         "date": "2026-12-06"
       },
       "games": {
@@ -2118,7 +2118,7 @@
       "lastSeen": "2026-12-06",
       "lastAppearance": {
         "game": "castle-fireworks",
-        "rank": 5,
+        "rank": 2,
         "date": "2026-12-06"
       },
       "games": {
@@ -2872,11 +2872,11 @@
     },
     "AtziriDayre": {
       "avatar": "e04f19c2e7bc110f6a03a5a9b227c2e6.png",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "lastAppearance": {
         "game": "castle-fireworks",
-        "rank": 1,
-        "date": "2026-12-05"
+        "rank": 4,
+        "date": "2026-12-06"
       },
       "games": {
         "jungle-cruise": {
@@ -4176,12 +4176,12 @@
       }
     },
     "PrincessCutezada": {
-      "avatar": "d35a4adb4ef7de9136ec3990facd50bf.png",
-      "lastSeen": "2026-12-05",
+      "avatar": "10c39716c0c6ff8b1240f78f3a8dcf11.png",
+      "lastSeen": "2026-12-06",
       "lastAppearance": {
-        "game": "castle-fireworks",
-        "rank": 6,
-        "date": "2026-12-05"
+        "game": "haunted-mansion",
+        "rank": 1,
+        "date": "2026-12-06"
       },
       "games": {
         "castle-fireworks": {
@@ -25191,7 +25191,7 @@
       }
     },
     "livycakes": {
-      "avatar": "77f4333124c9c4577b826da3a7072ad0.png",
+      "avatar": "024fc7f4efe1a651cd1ef47b4c926a78.png",
       "lastSeen": "2026-12-06",
       "lastAppearance": {
         "game": "haunted-mansion",
@@ -28431,11 +28431,11 @@
     },
     "unitedmagic": {
       "avatar": null,
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "lastAppearance": {
         "game": "haunted-mansion",
-        "rank": 9,
-        "date": "2026-12-05"
+        "rank": 4,
+        "date": "2026-12-06"
       },
       "games": {
         "jungle-cruise": {
@@ -29813,7 +29813,7 @@
       }
     },
     "ohsnapitzcaitlyn": {
-      "avatar": "45fd51696c27330596bab619e16270df.png",
+      "avatar": "a2ad5f8b4eb81999234ebfb688964252.png",
       "lastSeen": "2026-12-06",
       "lastAppearance": {
         "game": "jungle-cruise",
@@ -31421,11 +31421,11 @@
     },
     "ptse007": {
       "avatar": null,
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "lastAppearance": {
-        "game": "pirates",
-        "rank": 4,
-        "date": "2026-12-05"
+        "game": "castle-fireworks",
+        "rank": 7,
+        "date": "2026-12-06"
       },
       "games": {
         "pirates": {
@@ -31723,6 +31723,48 @@
           "bestScore": 4482,
           "date": "2026-12-06",
           "rank": 6
+        }
+      }
+    },
+    "CrazyStarMouse": {
+      "avatar": null,
+      "lastSeen": "2026-12-06",
+      "lastAppearance": {
+        "game": "castle-fireworks",
+        "rank": 8,
+        "date": "2026-12-06"
+      },
+      "games": {
+        "castle-fireworks": {
+          "bestScore": 762,
+          "date": "2026-12-06",
+          "rank": 8
+        },
+        "jungle-cruise": {
+          "bestScore": 19415,
+          "date": "2026-12-06",
+          "rank": 9
+        }
+      }
+    },
+    "ChrisPNugget": {
+      "avatar": null,
+      "lastSeen": "2026-12-06",
+      "lastAppearance": {
+        "game": "castle-fireworks",
+        "rank": 9,
+        "date": "2026-12-06"
+      },
+      "games": {
+        "castle-fireworks": {
+          "bestScore": 594,
+          "date": "2026-12-06",
+          "rank": 9
+        },
+        "jungle-cruise": {
+          "bestScore": 4482,
+          "date": "2026-12-06",
+          "rank": 10
         }
       }
     }
