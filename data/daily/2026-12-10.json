@@ -1,61 +1,55 @@
 {
   "date": "2026-12-10",
-  "scrapedAt": "2026-12-10T09:18:23.581Z",
+  "scrapedAt": "2026-12-11T05:39:38.691Z",
   "games": {
     "castle-fireworks": {
       "name": "Castle Fireworks Remixed",
       "today": {
-        "topAvatar": "1a7222d50ac68626603c355fa42687a9.png",
-        "scores": [
-          {
-            "rank": 1,
-            "username": "AtziriDayre",
-            "score": 5585
-          }
-        ]
+        "topAvatar": null,
+        "scores": []
       },
       "yesterday": {
-        "topAvatar": "e07a08857dc043c80bc7d008c96379a2.png",
+        "topAvatar": "9614ea237d2d4a1ef47235df2b9db927.png",
         "scores": [
           {
             "rank": 1,
-            "username": "VMKNeec",
-            "score": 11114
+            "username": "Jewelsy",
+            "score": 10178
           },
           {
             "rank": 2,
-            "username": "Luckymaxer",
-            "score": 9084
+            "username": "MollyMolusk",
+            "score": 8714
           },
           {
             "rank": 3,
-            "username": "MollyMolusk",
-            "score": 8792
+            "username": "AtziriDayre",
+            "score": 7198
           },
           {
             "rank": 4,
             "username": "MissAnnaNovang",
-            "score": 7549
+            "score": 7164
           },
           {
             "rank": 5,
-            "username": "AtziriDayre",
-            "score": 7382
+            "username": "haylie",
+            "score": 5639
           },
           {
             "rank": 6,
-            "username": "HisLittleLionheart",
-            "score": 6568
+            "username": "FreakyYoungNurse",
+            "score": 4682
           },
           {
             "rank": 7,
-            "username": "bluedreamxx",
-            "score": 2748
+            "username": "Kala",
+            "score": 2314
           },
           {
             "rank": 8,
-            "username": "Guest10152434",
-            "score": 1626
+            "username": "Guest10152439",
+            "score": 113
           }
         ]
       },
@@ -118,66 +112,87 @@
     "pirates": {
       "name": "Pirates of the Caribbean",
       "today": {
-        "topAvatar": null,
-        "scores": []
-      },
-      "yesterday": {
-        "topAvatar": "1d6d94cfaff0291a114e6847e7675c02.png",
+        "topAvatar": "e1f11234709cb77c1eaf823babfb36e8.png",
         "scores": [
           {
             "rank": 1,
-            "username": "Erie",
-            "score": 396
+            "username": "Diamond-K",
+            "score": 246
           },
           {
             "rank": 2,
-            "username": "eeriee",
-            "score": 362
+            "username": "Diamond-J",
+            "score": 242
           },
           {
             "rank": 3,
-            "username": "Wavves",
-            "score": 325
+            "username": "Disco!",
+            "score": 105
           },
           {
             "rank": 4,
-            "username": "Cheyasaur",
-            "score": 306
+            "username": "GuestPassPlus",
+            "score": 75
+          }
+        ]
+      },
+      "yesterday": {
+        "topAvatar": "d4d0677e3e4549f24ee425ecf76fce08.png",
+        "scores": [
+          {
+            "rank": 1,
+            "username": "Dancing",
+            "score": 339
           },
           {
-            "rank": 5,
-            "username": "Dancing",
+            "rank": 2,
+            "username": "Cheyasaur",
+            "score": 297
+          },
+          {
+            "rank": 3,
+            "username": "magickate",
+            "score": 283
+          },
+          {
+            "rank": 4,
+            "username": "SmileyKileyCat",
             "score": 276
           },
           {
+            "rank": 5,
+            "username": "Erie",
+            "score": 273
+          },
+          {
             "rank": 6,
-            "username": "CristianoRonaldo",
-            "score": 245
+            "username": "Wanderlustt",
+            "score": 246
           },
           {
             "rank": 7,
-            "username": "ptse007",
-            "score": 232
+            "username": "Disco!",
+            "score": 240
           },
           {
             "rank": 8,
-            "username": "KLUVVV",
-            "score": 231
+            "username": "Kenneth123",
+            "score": 235
           },
           {
             "rank": 9,
-            "username": "magickate",
-            "score": 222
+            "username": "eeriee",
+            "score": 232
           },
           {
             "rank": 10,
-            "username": "Guest10152437",
-            "score": 62
+            "username": "doctorseeker",
+            "score": 229
           }
         ]
       },
       "highscores": {
-        "topAvatar": "1d6d94cfaff0291a114e6847e7675c02.png",
+        "topAvatar": "dd839787709b40e4258e22424c065a8d.png",
         "scores": [
           {
             "rank": 1,
@@ -240,77 +255,77 @@
           {
             "rank": 1,
             "username": "Shadow_Rose",
-            "score": 143
+            "score": 56
           },
           {
             "rank": 2,
-            "username": "Sandblasted_OctoNuggie",
-            "score": 92
+            "username": "PrincessCutezada",
+            "score": 49
           },
           {
             "rank": 3,
-            "username": "-Hannah-",
-            "score": 46
+            "username": "Sandblasted_OctoNuggie",
+            "score": 37
           },
           {
             "rank": 4,
             "username": "Expect",
-            "score": 45
+            "score": 29
           }
         ]
       },
       "yesterday": {
-        "topAvatar": "50c3e6473e2bac614c25f8e0c8e94ea2.png",
+        "topAvatar": "95a5b09cb898c8066f39e3fe1ffd945a.png",
         "scores": [
           {
             "rank": 1,
-            "username": "unitedmagic",
-            "score": 116
+            "username": "AstroVioletRose",
+            "score": 155
           },
           {
             "rank": 2,
-            "username": "SammyxxFairy",
-            "score": 88
+            "username": "Shadow_Rose",
+            "score": 143
           },
           {
             "rank": 3,
-            "username": "KaseyAmber",
-            "score": 82
+            "username": "unitedmagic",
+            "score": 124
           },
           {
             "rank": 4,
-            "username": "bluedreamxx",
-            "score": 73
+            "username": "Sandblasted_OctoNuggie",
+            "score": 92
           },
           {
             "rank": 5,
-            "username": "Shadow_Rose",
-            "score": 69
+            "username": "JustForFun",
+            "score": 78
           },
           {
             "rank": 6,
-            "username": "scortatia",
-            "score": 66
+            "username": "Wavves",
+            "score": 68
           },
           {
             "rank": 7,
-            "username": "MagicMinnieMare",
-            "score": 63
+            "username": "Bernardo_S_Rocks",
+            "score": 62
           },
           {
             "rank": 8,
-            "username": "Sandblasted_OctoNuggie",
-            "score": 58
+            "username": "Naiant",
+            "score": 61
           },
           {
             "rank": 9,
-            "username": "BuckyBarnes",
-            "score": 57
+            "username": "Jewelsy",
+            "score": 59
           },
           {
             "rank": 10,
-            "username": "PrincessCutezada",
-            "score": 56
+            "username": "Expect",
+            "score": 58
           }
         ]
       },
@@ -373,72 +388,62 @@
     "jungle-cruise": {
       "name": "Jungle Cruise",
       "today": {
-        "topAvatar": "0c377ff48f6a33e1337c6c35c8881870.png",
-        "scores": [
-          {
-            "rank": 1,
-            "username": "Eliiott",
-            "score": 50889
-          },
-          {
-            "rank": 2,
-            "username": "bluedreamxx",
-            "score": 39158
-          }
-        ]
-      },
-      "yesterday": {
-        "topAvatar": "cc65fa0eb47215b83e3e893f9b211e08.png",
+        "topAvatar": "9959ddd077fdb4a72ab7bddbd1663b93.png",
         "scores": [
           {
             "rank": 1,
             "username": "ohsnapitzcaitlyn",
-            "score": 53050
+            "score": 52700
           },
           {
             "rank": 2,
             "username": "Eliiott",
-            "score": 51237
+            "score": 50319
+          }
+        ]
+      },
+      "yesterday": {
+        "topAvatar": "9959ddd077fdb4a72ab7bddbd1663b93.png",
+        "scores": [
+          {
+            "rank": 1,
+            "username": "ohsnapitzcaitlyn",
+            "score": 53479
+          },
+          {
+            "rank": 2,
+            "username": "Wavves",
+            "score": 52387
           },
           {
             "rank": 3,
-            "username": "Wavves",
-            "score": 51160
+            "username": "Eliiott",
+            "score": 51263
           },
           {
             "rank": 4,
             "username": "BlueSorcerer",
-            "score": 49961
+            "score": 50473
           },
           {
             "rank": 5,
             "username": "JustForFun",
-            "score": 49741
+            "score": 50378
           },
           {
             "rank": 6,
-            "username": "starmagic",
-            "score": 44066
+            "username": "babyyodalicious",
+            "score": 47285
           },
           {
             "rank": 7,
             "username": "bluedreamxx",
-            "score": 42790
+            "score": 39158
           },
           {
             "rank": 8,
-            "username": "Guest10152434",
-            "score": 24894
-          },
-          {
-            "rank": 9,
-            "username": "CrazyStarMouse",
-            "score": 24248
-          },
-          {
-            "rank": 10,
-            "username": "ChrisPNugget",
-            "score": 14570
+            "username": "ENTERPRISE",
+            "score": 0
           }
         ]
       },
