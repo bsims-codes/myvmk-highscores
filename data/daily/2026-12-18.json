@@ -1,19 +1,24 @@
 {
   "date": "2026-12-18",
-  "scrapedAt": "2026-12-18T17:35:24.666Z",
+  "scrapedAt": "2026-12-18T21:47:14.489Z",
   "games": {
     "castle-fireworks": {
       "name": "Castle Fireworks Remixed",
       "today": {
-        "topAvatar": "023e6ab3ade837cc165770f4482115ef.png",
+        "topAvatar": "2aa3e62a171f3be21586b33f1fa41fea.png",
         "scores": [
           {
             "rank": 1,
-            "username": "kennedydelane",
-            "score": 1586
+            "username": "Supercatygirl",
+            "score": 8408
           },
           {
             "rank": 2,
+            "username": "kennedydelane",
+            "score": 1841
+          },
+          {
+            "rank": 3,
             "username": "Guest10106560",
             "score": 74
           }
@@ -35,7 +40,7 @@
         ]
       },
       "highscores": {
-        "topAvatar": "e07a08857dc043c80bc7d008c96379a2.png",
+        "topAvatar": "ce15f8dd03fbe68ab3baa4a3b94e2fa7.png",
         "scores": [
           {
             "rank": 1,
@@ -180,17 +185,17 @@
     "haunted-mansion": {
       "name": "Haunted Mansion",
       "today": {
-        "topAvatar": "9e97aceb226314018ee8a7a2ecb3dd10.png",
+        "topAvatar": "759eb5eda0f4e445092fc160bb4139c6.png",
         "scores": [
           {
             "rank": 1,
             "username": "Adroit_Antics",
-            "score": 79
+            "score": 87
           },
           {
             "rank": 2,
             "username": "LakeLady",
-            "score": 72
+            "score": 78
           },
           {
             "rank": 3,
@@ -204,11 +209,26 @@
           },
           {
             "rank": 5,
+            "username": "SpookyBrightFairy",
+            "score": 54
+          },
+          {
+            "rank": 6,
+            "username": "Naiant",
+            "score": 47
+          },
+          {
+            "rank": 7,
+            "username": "unitedmagic",
+            "score": 40
+          },
+          {
+            "rank": 8,
             "username": "PrincessCutezada",
             "score": 40
           },
           {
-            "rank": 6,
+            "rank": 9,
             "username": "kennedydelane",
             "score": 0
           }
@@ -337,6 +357,11 @@
           },
           {
             "rank": 3,
+            "username": "starmagic",
+            "score": 45091
+          },
+          {
+            "rank": 4,
             "username": "Belthazar",
             "score": 44768
           }
