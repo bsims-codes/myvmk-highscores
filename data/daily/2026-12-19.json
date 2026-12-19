@@ -1,12 +1,18 @@
 {
   "date": "2026-12-19",
-  "scrapedAt": "2026-12-19T11:46:19.297Z",
+  "scrapedAt": "2026-12-19T16:50:49.090Z",
   "games": {
     "castle-fireworks": {
       "name": "Castle Fireworks Remixed",
       "today": {
-        "topAvatar": null,
-        "scores": []
+        "topAvatar": "31c61a23421286abfa6f2e5c2b5f0c65.png",
+        "scores": [
+          {
+            "rank": 1,
+            "username": "AtziriDayre",
+            "score": 5932
+          }
+        ]
       },
       "yesterday": {
         "topAvatar": "d1ff7d10e3d899a3239141fe011b696d.png",
@@ -92,7 +98,7 @@
     "pirates": {
       "name": "Pirates of the Caribbean",
       "today": {
-        "topAvatar": "34a41ac95b19f0e01fd045f8625a586b.png",
+        "topAvatar": "a462db62b4336227b90178e50b7db4fe.png",
         "scores": [
           {
             "rank": 1,
@@ -127,7 +133,7 @@
         ]
       },
       "yesterday": {
-        "topAvatar": "34a41ac95b19f0e01fd045f8625a586b.png",
+        "topAvatar": "a462db62b4336227b90178e50b7db4fe.png",
         "scores": [
           {
             "rank": 1,
@@ -191,12 +197,12 @@
           },
           {
             "rank": 8,
-            "username": "eeriee",
+            "username": "EpicRose",
             "score": 362
           },
           {
             "rank": 9,
-            "username": "EpicRose",
+            "username": "eeriee",
             "score": 362
           },
           {
@@ -229,13 +235,23 @@
           },
           {
             "rank": 4,
+            "username": "AstroVioletRose",
+            "score": 53
+          },
+          {
+            "rank": 5,
             "username": "PrinceGeminii",
-            "score": 37
+            "score": 47
+          },
+          {
+            "rank": 6,
+            "username": "Adroit_Antics",
+            "score": 36
           }
         ]
       },
       "yesterday": {
-        "topAvatar": "014d5618cf80784e0389d9db03d53ce3.png",
+        "topAvatar": "ea6d883d70621cc787a40a32c0f36880.png",
         "scores": [
           {
             "rank": 1,
@@ -249,12 +265,12 @@
           },
           {
             "rank": 3,
-            "username": "PrinceGeminii",
+            "username": "Shadow_Rose",
             "score": 60
           },
           {
             "rank": 4,
-            "username": "Shadow_Rose",
+            "username": "PrinceGeminii",
             "score": 60
           },
           {
@@ -362,8 +378,18 @@
           },
           {
             "rank": 3,
+            "username": "BlueSorcerer",
+            "score": 48508
+          },
+          {
+            "rank": 4,
             "username": "Jungle_Cruise",
             "score": 42051
+          },
+          {
+            "rank": 5,
+            "username": "Wanderlustt",
+            "score": 41434
           }
         ]
       },
