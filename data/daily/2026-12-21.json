@@ -1,15 +1,31 @@
 {
   "date": "2026-12-21",
-  "scrapedAt": "2026-12-21T14:47:10.583Z",
+  "scrapedAt": "2026-12-21T22:27:34.355Z",
   "games": {
     "castle-fireworks": {
       "name": "Castle Fireworks Remixed",
       "today": {
-        "topAvatar": null,
-        "scores": []
+        "topAvatar": "1afd733312ae8cd76b0228017c54abd7.png",
+        "scores": [
+          {
+            "rank": 1,
+            "username": "AtziriDayre",
+            "score": 7655
+          },
+          {
+            "rank": 2,
+            "username": "wondercat_19",
+            "score": 2908
+          },
+          {
+            "rank": 3,
+            "username": "Guest10152519",
+            "score": 276
+          }
+        ]
       },
       "yesterday": {
-        "topAvatar": "7edb39e9134f31727a9cf6e76e8f7da0.png",
+        "topAvatar": "101d9e5b7c8f690d1dd7f72b7984d510.png",
         "scores": [
           {
             "rank": 1,
@@ -28,7 +44,7 @@
           },
           {
             "rank": 4,
-            "username": "Guest10152505",
+            "username": "KindPrinceLittle",
             "score": 1102
           },
           {
@@ -49,7 +65,7 @@
         ]
       },
       "highscores": {
-        "topAvatar": "7edb39e9134f31727a9cf6e76e8f7da0.png",
+        "topAvatar": "101d9e5b7c8f690d1dd7f72b7984d510.png",
         "scores": [
           {
             "rank": 1,
@@ -231,12 +247,12 @@
           },
           {
             "rank": 8,
-            "username": "EpicRose",
+            "username": "eeriee",
             "score": 362
           },
           {
             "rank": 9,
-            "username": "eeriee",
+            "username": "EpicRose",
             "score": 362
           },
           {
@@ -261,6 +277,26 @@
             "rank": 2,
             "username": "PrinceGeminii",
             "score": 54
+          },
+          {
+            "rank": 3,
+            "username": "PrincessCutezada",
+            "score": 44
+          },
+          {
+            "rank": 4,
+            "username": "VMKNeec",
+            "score": 33
+          },
+          {
+            "rank": 5,
+            "username": "mikgriz",
+            "score": 31
+          },
+          {
+            "rank": 6,
+            "username": "wondercat_19",
+            "score": 22
           }
         ]
       },
@@ -383,16 +419,21 @@
           {
             "rank": 1,
             "username": "Eliiott",
-            "score": 51048
+            "score": 51294
           },
           {
             "rank": 2,
+            "username": "BlueSorcerer",
+            "score": 49151
+          },
+          {
+            "rank": 3,
             "username": "JustForFun",
             "score": 45676
           },
           {
-            "rank": 3,
-            "username": "Guest10152505",
+            "rank": 4,
+            "username": "KindPrinceLittle",
             "score": 19549
           }
         ]
