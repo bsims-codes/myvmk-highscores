@@ -1,12 +1,38 @@
 {
   "date": "2026-12-24",
-  "scrapedAt": "2026-12-24T10:00:23.240Z",
+  "scrapedAt": "2026-12-24T18:34:05.853Z",
   "games": {
     "castle-fireworks": {
       "name": "Castle Fireworks Remixed",
       "today": {
-        "topAvatar": null,
-        "scores": []
+        "topAvatar": "a5eaf1e67d375024710a24c20fc62996.png",
+        "scores": [
+          {
+            "rank": 1,
+            "username": "MissAnnaNovang",
+            "score": 7456
+          },
+          {
+            "rank": 2,
+            "username": "bluedreamxx",
+            "score": 3091
+          },
+          {
+            "rank": 3,
+            "username": "AceTonyM",
+            "score": 1193
+          },
+          {
+            "rank": 4,
+            "username": "lilsprite",
+            "score": 981
+          },
+          {
+            "rank": 5,
+            "username": "JumpingShinyPotato",
+            "score": 44
+          }
+        ]
       },
       "yesterday": {
         "topAvatar": "173089ecb2053a339b0802053397a04b.png",
@@ -241,12 +267,12 @@
           },
           {
             "rank": 8,
-            "username": "EpicRose",
+            "username": "eeriee",
             "score": 362
           },
           {
             "rank": 9,
-            "username": "eeriee",
+            "username": "EpicRose",
             "score": 362
           },
           {
@@ -269,11 +295,16 @@
           },
           {
             "rank": 2,
+            "username": "MissAnnaNovang",
+            "score": 58
+          },
+          {
+            "rank": 3,
             "username": "Shadow_Rose",
             "score": 57
           },
           {
-            "rank": 3,
+            "rank": 4,
             "username": "PrinceGeminii",
             "score": 55
           }
@@ -354,12 +385,12 @@
           },
           {
             "rank": 5,
-            "username": "Nayru",
+            "username": "JustForFun",
             "score": 149
           },
           {
             "rank": 6,
-            "username": "JustForFun",
+            "username": "Nayru",
             "score": 149
           },
           {
@@ -398,7 +429,17 @@
           {
             "rank": 2,
             "username": "Eliiott",
-            "score": 51053
+            "score": 51184
+          },
+          {
+            "rank": 3,
+            "username": "bluedreamxx",
+            "score": 42728
+          },
+          {
+            "rank": 4,
+            "username": "Adroit_Antics",
+            "score": 42656
           }
         ]
       },

@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-24",
-  "userCount": 1678,
+  "userCount": 1680,
   "users": {
     "kazino": {
       "avatar": "97dea0d669a7d8a4d519f83c97f0a4c4.png",
@@ -70,7 +70,7 @@
       "lastSeen": "2026-12-24",
       "lastAppearance": {
         "game": "haunted-mansion",
-        "rank": 6,
+        "rank": 5,
         "date": "2026-12-24"
       },
       "games": {
@@ -192,11 +192,11 @@
     },
     "MissAnnaNovang": {
       "avatar": "a5eaf1e67d375024710a24c20fc62996.png",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "lastAppearance": {
         "game": "castle-fireworks",
-        "rank": 2,
-        "date": "2026-12-23"
+        "rank": 1,
+        "date": "2026-12-24"
       },
       "games": {
         "castle-fireworks": {
@@ -3827,7 +3827,7 @@
       "lastSeen": "2026-12-24",
       "lastAppearance": {
         "game": "pirates",
-        "rank": 9,
+        "rank": 8,
         "date": "2026-12-24"
       },
       "games": {
@@ -28821,11 +28821,11 @@
     },
     "Adroit_Antics": {
       "avatar": "61c642d85b6083f3ac1f9ab68d3833cb.png",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "lastAppearance": {
-        "game": "haunted-mansion",
-        "rank": 6,
-        "date": "2026-12-23"
+        "game": "jungle-cruise",
+        "rank": 4,
+        "date": "2026-12-24"
       },
       "games": {
         "jungle-cruise": {
@@ -30544,11 +30544,11 @@
     },
     "bluedreamxx": {
       "avatar": null,
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-24",
       "lastAppearance": {
         "game": "castle-fireworks",
-        "rank": 5,
-        "date": "2026-12-12"
+        "rank": 2,
+        "date": "2026-12-24"
       },
       "games": {
         "castle-fireworks": {
@@ -32318,11 +32318,11 @@
     },
     "JumpingShinyPotato": {
       "avatar": null,
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-24",
       "lastAppearance": {
         "game": "castle-fireworks",
         "rank": 5,
-        "date": "2026-12-21"
+        "date": "2026-12-24"
       },
       "games": {
         "castle-fireworks": {
@@ -32531,6 +32531,38 @@
           "bestScore": 268,
           "date": "2026-12-24",
           "rank": 6
+        }
+      }
+    },
+    "AceTonyM": {
+      "avatar": null,
+      "lastSeen": "2026-12-24",
+      "lastAppearance": {
+        "game": "castle-fireworks",
+        "rank": 3,
+        "date": "2026-12-24"
+      },
+      "games": {
+        "castle-fireworks": {
+          "bestScore": 1193,
+          "date": "2026-12-24",
+          "rank": 3
+        }
+      }
+    },
+    "lilsprite": {
+      "avatar": null,
+      "lastSeen": "2026-12-24",
+      "lastAppearance": {
+        "game": "castle-fireworks",
+        "rank": 4,
+        "date": "2026-12-24"
+      },
+      "games": {
+        "castle-fireworks": {
+          "bestScore": 981,
+          "date": "2026-12-24",
+          "rank": 4
         }
       }
     }
