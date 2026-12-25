@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-24",
-  "userCount": 1680,
+  "userCount": 1683,
   "users": {
     "kazino": {
       "avatar": "97dea0d669a7d8a4d519f83c97f0a4c4.png",
@@ -1734,8 +1734,8 @@
       "avatar": "3c807211465d6a1a5d78f5b7d31f7d51.png",
       "lastSeen": "2026-12-24",
       "lastAppearance": {
-        "game": "jungle-cruise",
-        "rank": 10,
+        "game": "haunted-mansion",
+        "rank": 6,
         "date": "2026-12-24"
       },
       "games": {
@@ -2118,7 +2118,7 @@
       "lastSeen": "2026-12-24",
       "lastAppearance": {
         "game": "castle-fireworks",
-        "rank": 2,
+        "rank": 1,
         "date": "2026-12-24"
       },
       "games": {
@@ -3475,11 +3475,11 @@
     },
     "MadBubbleAngel": {
       "avatar": null,
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-24",
       "lastAppearance": {
         "game": "haunted-mansion",
-        "rank": 6,
-        "date": "2026-12-22"
+        "rank": 7,
+        "date": "2026-12-24"
       },
       "games": {
         "castle-fireworks": {
@@ -4623,11 +4623,11 @@
     },
     "Naiant": {
       "avatar": "6d7a2d799f779fc88d1739d39dde5e45.png",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "lastAppearance": {
         "game": "haunted-mansion",
-        "rank": 3,
-        "date": "2026-12-23"
+        "rank": 5,
+        "date": "2026-12-24"
       },
       "games": {
         "haunted-mansion": {
@@ -29833,7 +29833,7 @@
       }
     },
     "ohsnapitzcaitlyn": {
-      "avatar": "c611447ca3c86c6e96654c2df25e02e5.png",
+      "avatar": "4c8495b3dc66ffb80dd708a892622e5a.png",
       "lastSeen": "2026-12-24",
       "lastAppearance": {
         "game": "jungle-cruise",
@@ -32563,6 +32563,59 @@
           "bestScore": 981,
           "date": "2026-12-24",
           "rank": 4
+        }
+      }
+    },
+    "Guest10152553": {
+      "avatar": null,
+      "lastSeen": "2026-12-24",
+      "lastAppearance": {
+        "game": "jungle-cruise",
+        "rank": 5,
+        "date": "2026-12-24"
+      },
+      "games": {
+        "castle-fireworks": {
+          "bestScore": 834,
+          "date": "2026-12-24",
+          "rank": 6
+        },
+        "jungle-cruise": {
+          "bestScore": 40602,
+          "date": "2026-12-24",
+          "rank": 5
+        }
+      }
+    },
+    "Guest10152555": {
+      "avatar": null,
+      "lastSeen": "2026-12-24",
+      "lastAppearance": {
+        "game": "castle-fireworks",
+        "rank": 7,
+        "date": "2026-12-24"
+      },
+      "games": {
+        "castle-fireworks": {
+          "bestScore": 358,
+          "date": "2026-12-24",
+          "rank": 7
+        }
+      }
+    },
+    "Guest10152556": {
+      "avatar": null,
+      "lastSeen": "2026-12-24",
+      "lastAppearance": {
+        "game": "castle-fireworks",
+        "rank": 8,
+        "date": "2026-12-24"
+      },
+      "games": {
+        "castle-fireworks": {
+          "bestScore": 140,
+          "date": "2026-12-24",
+          "rank": 8
         }
       }
     }

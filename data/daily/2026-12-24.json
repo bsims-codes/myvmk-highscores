@@ -1,34 +1,54 @@
 {
   "date": "2026-12-24",
-  "scrapedAt": "2026-12-24T18:34:05.853Z",
+  "scrapedAt": "2026-12-25T01:11:20.873Z",
   "games": {
     "castle-fireworks": {
       "name": "Castle Fireworks Remixed",
       "today": {
-        "topAvatar": "a5eaf1e67d375024710a24c20fc62996.png",
+        "topAvatar": "d1ff7d10e3d899a3239141fe011b696d.png",
         "scores": [
           {
             "rank": 1,
+            "username": "MollyMolusk",
+            "score": 8248
+          },
+          {
+            "rank": 2,
             "username": "MissAnnaNovang",
             "score": 7456
           },
           {
-            "rank": 2,
+            "rank": 3,
             "username": "bluedreamxx",
             "score": 3091
           },
           {
-            "rank": 3,
+            "rank": 4,
             "username": "AceTonyM",
             "score": 1193
           },
           {
-            "rank": 4,
+            "rank": 5,
             "username": "lilsprite",
             "score": 981
           },
           {
-            "rank": 5,
+            "rank": 6,
+            "username": "Guest10152553",
+            "score": 834
+          },
+          {
+            "rank": 7,
+            "username": "Guest10152555",
+            "score": 358
+          },
+          {
+            "rank": 8,
+            "username": "Guest10152556",
+            "score": 140
+          },
+          {
+            "rank": 9,
             "username": "JumpingShinyPotato",
             "score": 44
           }
@@ -307,6 +327,21 @@
             "rank": 4,
             "username": "PrinceGeminii",
             "score": 55
+          },
+          {
+            "rank": 5,
+            "username": "Naiant",
+            "score": 50
+          },
+          {
+            "rank": 6,
+            "username": "Rstar",
+            "score": 29
+          },
+          {
+            "rank": 7,
+            "username": "MadBubbleAngel",
+            "score": 0
           }
         ]
       },
@@ -419,7 +454,7 @@
     "jungle-cruise": {
       "name": "Jungle Cruise",
       "today": {
-        "topAvatar": "c611447ca3c86c6e96654c2df25e02e5.png",
+        "topAvatar": "4c8495b3dc66ffb80dd708a892622e5a.png",
         "scores": [
           {
             "rank": 1,
@@ -440,11 +475,16 @@
             "rank": 4,
             "username": "Adroit_Antics",
             "score": 42656
+          },
+          {
+            "rank": 5,
+            "username": "Guest10152553",
+            "score": 40602
           }
         ]
       },
       "yesterday": {
-        "topAvatar": "c611447ca3c86c6e96654c2df25e02e5.png",
+        "topAvatar": "4c8495b3dc66ffb80dd708a892622e5a.png",
         "scores": [
           {
             "rank": 1,
