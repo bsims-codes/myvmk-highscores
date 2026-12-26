@@ -1,34 +1,49 @@
 {
   "date": "2026-12-25",
-  "scrapedAt": "2026-12-25T18:35:26.293Z",
+  "scrapedAt": "2026-12-26T01:00:20.997Z",
   "games": {
     "castle-fireworks": {
       "name": "Castle Fireworks Remixed",
       "today": {
-        "topAvatar": "e0eab12fe45cdac50047374628356ce3.png",
+        "topAvatar": "571ea831cca62674acdb6bdfc421a3f2.png",
         "scores": [
           {
             "rank": 1,
-            "username": "Bunsy",
-            "score": 6136
+            "username": "Supercatygirl",
+            "score": 7770
           },
           {
             "rank": 2,
+            "username": "NessaGC",
+            "score": 7689
+          },
+          {
+            "rank": 3,
+            "username": "MissAnnaNovang",
+            "score": 7328
+          },
+          {
+            "rank": 4,
+            "username": "Bunsy",
+            "score": 7117
+          },
+          {
+            "rank": 5,
             "username": "HeadChef",
             "score": 2497
           },
           {
-            "rank": 3,
+            "rank": 6,
             "username": "dsnydeb",
             "score": 1270
           },
           {
-            "rank": 4,
+            "rank": 7,
             "username": "Victoriaa",
             "score": 1262
           },
           {
-            "rank": 5,
+            "rank": 8,
             "username": "elvic_",
             "score": 988
           }
@@ -282,12 +297,12 @@
           },
           {
             "rank": 8,
-            "username": "eeriee",
+            "username": "EpicRose",
             "score": 362
           },
           {
             "rank": 9,
-            "username": "EpicRose",
+            "username": "eeriee",
             "score": 362
           },
           {
@@ -395,12 +410,12 @@
           },
           {
             "rank": 5,
-            "username": "JustForFun",
+            "username": "Nayru",
             "score": 149
           },
           {
             "rank": 6,
-            "username": "Nayru",
+            "username": "JustForFun",
             "score": 149
           },
           {
@@ -429,7 +444,7 @@
     "jungle-cruise": {
       "name": "Jungle Cruise",
       "today": {
-        "topAvatar": "5c5882230eb992cea679ddf69672954e.png",
+        "topAvatar": "bb14a6e70399a04ad924b1da87712419.png",
         "scores": [
           {
             "rank": 1,
@@ -460,11 +475,16 @@
             "rank": 6,
             "username": "elvic_",
             "score": 32033
+          },
+          {
+            "rank": 7,
+            "username": "SillyBlinky",
+            "score": 26140
           }
         ]
       },
       "yesterday": {
-        "topAvatar": "5c5882230eb992cea679ddf69672954e.png",
+        "topAvatar": "bb14a6e70399a04ad924b1da87712419.png",
         "scores": [
           {
             "rank": 1,
