@@ -1,12 +1,18 @@
 {
   "date": "2026-12-26",
-  "scrapedAt": "2026-12-26T09:38:20.837Z",
+  "scrapedAt": "2026-12-26T17:33:45.159Z",
   "games": {
     "castle-fireworks": {
       "name": "Castle Fireworks Remixed",
       "today": {
-        "topAvatar": null,
-        "scores": []
+        "topAvatar": "465f7311d31a875044fc1cd5005481b8.png",
+        "scores": [
+          {
+            "rank": 1,
+            "username": "MissAnnaNovang",
+            "score": 7534
+          }
+        ]
       },
       "yesterday": {
         "topAvatar": "d1ff7d10e3d899a3239141fe011b696d.png",
@@ -256,12 +262,12 @@
           },
           {
             "rank": 8,
-            "username": "EpicRose",
+            "username": "eeriee",
             "score": 362
           },
           {
             "rank": 9,
-            "username": "eeriee",
+            "username": "EpicRose",
             "score": 362
           },
           {
@@ -286,6 +292,11 @@
             "rank": 2,
             "username": "Sandblasted_OctoNuggie",
             "score": 72
+          },
+          {
+            "rank": 3,
+            "username": "PrinceGeminii",
+            "score": 55
           }
         ]
       },
@@ -344,12 +355,12 @@
           },
           {
             "rank": 5,
-            "username": "Nayru",
+            "username": "JustForFun",
             "score": 149
           },
           {
             "rank": 6,
-            "username": "JustForFun",
+            "username": "Nayru",
             "score": 149
           },
           {
