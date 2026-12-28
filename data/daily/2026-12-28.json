@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "scrapedAt": "2026-12-28T11:04:21.520Z",
+  "scrapedAt": "2026-12-28T22:14:08.967Z",
   "games": {
     "castle-fireworks": {
       "name": "Castle Fireworks Remixed",
@@ -225,22 +225,47 @@
     "haunted-mansion": {
       "name": "Haunted Mansion",
       "today": {
-        "topAvatar": "b65ff2fd5b988bd3397b2dc76449071c.png",
+        "topAvatar": "67eb21c65cfd22745df769c3d8852e76.png",
         "scores": [
           {
             "rank": 1,
+            "username": "Magenta",
+            "score": 92
+          },
+          {
+            "rank": 2,
+            "username": "PrinceGeminii",
+            "score": 74
+          },
+          {
+            "rank": 3,
+            "username": "Naiant",
+            "score": 60
+          },
+          {
+            "rank": 4,
             "username": "-Hannah-",
             "score": 57
           },
           {
-            "rank": 2,
+            "rank": 5,
+            "username": "-Misty-",
+            "score": 57
+          },
+          {
+            "rank": 6,
             "username": "Shadow_Rose",
             "score": 54
           },
           {
-            "rank": 3,
+            "rank": 7,
             "username": "Sandblasted_OctoNuggie",
             "score": 49
+          },
+          {
+            "rank": 8,
+            "username": "PrincessCutezada",
+            "score": 46
           }
         ]
       },
@@ -274,17 +299,17 @@
           },
           {
             "rank": 6,
-            "username": "Jewelsy",
-            "score": 56
-          },
-          {
-            "rank": 7,
             "username": "Emzay",
             "score": 56
           },
           {
-            "rank": 8,
+            "rank": 7,
             "username": "-Hannah-",
+            "score": 56
+          },
+          {
+            "rank": 8,
+            "username": "Jewelsy",
             "score": 56
           },
           {
@@ -300,7 +325,7 @@
         ]
       },
       "highscores": {
-        "topAvatar": "a478976f1ea0aae5755aed9b3891db1c.png",
+        "topAvatar": "55acfdb2bb89b5d1156a95ea0850b181.png",
         "scores": [
           {
             "rank": 1,
@@ -363,7 +388,7 @@
           {
             "rank": 1,
             "username": "Eliiott",
-            "score": 51040
+            "score": 51201
           },
           {
             "rank": 2,
