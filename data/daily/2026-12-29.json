@@ -1,12 +1,23 @@
 {
   "date": "2026-12-29",
-  "scrapedAt": "2026-12-29T17:02:42.362Z",
+  "scrapedAt": "2026-12-29T23:20:27.135Z",
   "games": {
     "castle-fireworks": {
       "name": "Castle Fireworks Remixed",
       "today": {
-        "topAvatar": null,
-        "scores": []
+        "topAvatar": "0d41a177a07f78790cf7f550117d7e63.png",
+        "scores": [
+          {
+            "rank": 1,
+            "username": "ElectricCoolRice",
+            "score": 608
+          },
+          {
+            "rank": 2,
+            "username": "Curlie_Gurlie",
+            "score": 553
+          }
+        ]
       },
       "yesterday": {
         "topAvatar": "d1ff7d10e3d899a3239141fe011b696d.png",
@@ -107,25 +118,35 @@
     "pirates": {
       "name": "Pirates of the Caribbean",
       "today": {
-        "topAvatar": "91cc0be2c97510f77ce59fa29eb6ac27.png",
+        "topAvatar": "f4e7c86b79c668ed83678071167e94ac.png",
         "scores": [
           {
             "rank": 1,
+            "username": "Cheyasaur",
+            "score": 316
+          },
+          {
+            "rank": 2,
+            "username": "Tggrhny",
+            "score": 277
+          },
+          {
+            "rank": 3,
             "username": "magickate",
             "score": 273
           },
           {
-            "rank": 2,
+            "rank": 4,
+            "username": "Dancing",
+            "score": 259
+          },
+          {
+            "rank": 5,
             "username": "CristianoRonaldo",
             "score": 230
           },
           {
-            "rank": 3,
-            "username": "Cheyasaur",
-            "score": 193
-          },
-          {
-            "rank": 4,
+            "rank": 6,
             "username": "Britneeymarieee",
             "score": 165
           }
@@ -230,27 +251,57 @@
     "haunted-mansion": {
       "name": "Haunted Mansion",
       "today": {
-        "topAvatar": "ae1d5b08124ba7d013f55bb542e39009.png",
+        "topAvatar": "d607c1d5f0a5b7062e8d8b2b7792bd65.png",
         "scores": [
           {
             "rank": 1,
+            "username": "AstroVioletRose",
+            "score": 76
+          },
+          {
+            "rank": 2,
+            "username": "PrinceGeminii",
+            "score": 54
+          },
+          {
+            "rank": 3,
             "username": "Shadow_Rose",
             "score": 53
           },
           {
-            "rank": 2,
+            "rank": 4,
+            "username": "PrincessCutezada",
+            "score": 51
+          },
+          {
+            "rank": 5,
             "username": "Sandblasted_OctoNuggie",
             "score": 51
           },
           {
-            "rank": 3,
-            "username": "PrinceGeminii",
+            "rank": 6,
+            "username": "Naiant",
+            "score": 49
+          },
+          {
+            "rank": 7,
+            "username": "-Hannah-",
             "score": 48
+          },
+          {
+            "rank": 8,
+            "username": "ElectricCoolRice",
+            "score": 44
+          },
+          {
+            "rank": 9,
+            "username": "Clipper",
+            "score": 0
           }
         ]
       },
       "yesterday": {
-        "topAvatar": "b37d0668599554d9b9ed05415f4aa975.png",
+        "topAvatar": "437ae905cb7780403bcd59cf527eeabf.png",
         "scores": [
           {
             "rank": 1,
@@ -284,12 +335,12 @@
           },
           {
             "rank": 7,
-            "username": "-Hannah-",
+            "username": "-Misty-",
             "score": 57
           },
           {
             "rank": 8,
-            "username": "-Misty-",
+            "username": "-Hannah-",
             "score": 57
           },
           {
@@ -329,12 +380,12 @@
           },
           {
             "rank": 5,
-            "username": "JustForFun",
+            "username": "Nayru",
             "score": 149
           },
           {
             "rank": 6,
-            "username": "Nayru",
+            "username": "JustForFun",
             "score": 149
           },
           {
@@ -349,12 +400,12 @@
           },
           {
             "rank": 9,
-            "username": "livycakes",
+            "username": "PrincessCutezada",
             "score": 144
           },
           {
             "rank": 10,
-            "username": "PrincessCutezada",
+            "username": "livycakes",
             "score": 144
           }
         ]
@@ -372,6 +423,21 @@
           },
           {
             "rank": 2,
+            "username": "Fireheart",
+            "score": 50048
+          },
+          {
+            "rank": 3,
+            "username": "ElectricCoolRice",
+            "score": 37345
+          },
+          {
+            "rank": 4,
+            "username": "Guest10152581",
+            "score": 31433
+          },
+          {
+            "rank": 5,
             "username": "EverestSprings",
             "score": 30365
           }

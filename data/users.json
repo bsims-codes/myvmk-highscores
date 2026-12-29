@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-29",
-  "userCount": 1694,
+  "userCount": 1697,
   "users": {
     "kazino": {
       "avatar": "97dea0d669a7d8a4d519f83c97f0a4c4.png",
@@ -832,7 +832,7 @@
       }
     },
     "PrinceGeminii": {
-      "avatar": "b37d0668599554d9b9ed05415f4aa975.png",
+      "avatar": "437ae905cb7780403bcd59cf527eeabf.png",
       "lastSeen": "2026-12-29",
       "lastAppearance": {
         "game": "haunted-mansion",
@@ -911,11 +911,11 @@
     },
     "Tggrhny": {
       "avatar": "deedbbd7230133abb0bb76199870bb16.png",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-29",
       "lastAppearance": {
         "game": "pirates",
-        "rank": 3,
-        "date": "2026-12-27"
+        "rank": 2,
+        "date": "2026-12-29"
       },
       "games": {
         "pirates": {
@@ -4210,7 +4210,7 @@
       "lastSeen": "2026-12-29",
       "lastAppearance": {
         "game": "haunted-mansion",
-        "rank": 10,
+        "rank": 4,
         "date": "2026-12-29"
       },
       "games": {
@@ -9680,17 +9680,22 @@
     },
     "Clipper": {
       "avatar": "14a5d6b1b657278ee6b9f38d5f3a1126.png",
-      "lastSeen": "2026-08-12",
+      "lastSeen": "2026-12-29",
       "lastAppearance": {
-        "game": "castle-fireworks",
-        "rank": 5,
-        "date": "2026-08-12"
+        "game": "haunted-mansion",
+        "rank": 9,
+        "date": "2026-12-29"
       },
       "games": {
         "castle-fireworks": {
           "bestScore": 5192,
           "date": "2026-02-23",
           "rank": 1
+        },
+        "haunted-mansion": {
+          "bestScore": 0,
+          "date": null,
+          "rank": null
         }
       }
     },
@@ -27598,11 +27603,11 @@
       }
     },
     "Cheyasaur": {
-      "avatar": "5787e168813543569a8a238d0a140aa4.png",
+      "avatar": "f4e7c86b79c668ed83678071167e94ac.png",
       "lastSeen": "2026-12-29",
       "lastAppearance": {
         "game": "pirates",
-        "rank": 3,
+        "rank": 1,
         "date": "2026-12-29"
       },
       "games": {
@@ -32195,11 +32200,11 @@
     },
     "Curlie_Gurlie": {
       "avatar": null,
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-29",
       "lastAppearance": {
         "game": "castle-fireworks",
-        "rank": 8,
-        "date": "2026-12-17"
+        "rank": 2,
+        "date": "2026-12-29"
       },
       "games": {
         "castle-fireworks": {
@@ -32822,6 +32827,64 @@
           "bestScore": 30365,
           "date": "2026-12-29",
           "rank": 2
+        }
+      }
+    },
+    "ElectricCoolRice": {
+      "avatar": "0d41a177a07f78790cf7f550117d7e63.png",
+      "lastSeen": "2026-12-29",
+      "lastAppearance": {
+        "game": "castle-fireworks",
+        "rank": 1,
+        "date": "2026-12-29"
+      },
+      "games": {
+        "castle-fireworks": {
+          "bestScore": 608,
+          "date": "2026-12-29",
+          "rank": 1
+        },
+        "haunted-mansion": {
+          "bestScore": 44,
+          "date": "2026-12-29",
+          "rank": 8
+        },
+        "jungle-cruise": {
+          "bestScore": 37345,
+          "date": "2026-12-29",
+          "rank": 3
+        }
+      }
+    },
+    "Fireheart": {
+      "avatar": null,
+      "lastSeen": "2026-12-29",
+      "lastAppearance": {
+        "game": "jungle-cruise",
+        "rank": 2,
+        "date": "2026-12-29"
+      },
+      "games": {
+        "jungle-cruise": {
+          "bestScore": 50048,
+          "date": "2026-12-29",
+          "rank": 2
+        }
+      }
+    },
+    "Guest10152581": {
+      "avatar": null,
+      "lastSeen": "2026-12-29",
+      "lastAppearance": {
+        "game": "jungle-cruise",
+        "rank": 4,
+        "date": "2026-12-29"
+      },
+      "games": {
+        "jungle-cruise": {
+          "bestScore": 31433,
+          "date": "2026-12-29",
+          "rank": 4
         }
       }
     }
