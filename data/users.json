@@ -101,12 +101,12 @@
       }
     },
     "Jewelsy": {
-      "avatar": "d9d9e3ae0f988482f731b3c26bb19368.png",
-      "lastSeen": "2026-12-29",
+      "avatar": "4529382197112503ff0ce772409bdac6.png",
+      "lastSeen": "2026-12-30",
       "lastAppearance": {
-        "game": "haunted-mansion",
-        "rank": 4,
-        "date": "2026-12-29"
+        "game": "castle-fireworks",
+        "rank": 1,
+        "date": "2026-12-30"
       },
       "games": {
         "castle-fireworks": {
@@ -192,11 +192,11 @@
     },
     "MissAnnaNovang": {
       "avatar": "465f7311d31a875044fc1cd5005481b8.png",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-30",
       "lastAppearance": {
         "game": "castle-fireworks",
         "rank": 2,
-        "date": "2026-12-27"
+        "date": "2026-12-30"
       },
       "games": {
         "castle-fireworks": {
@@ -1154,8 +1154,8 @@
       "avatar": "b65ff2fd5b988bd3397b2dc76449071c.png",
       "lastSeen": "2026-12-30",
       "lastAppearance": {
-        "game": "haunted-mansion",
-        "rank": 7,
+        "game": "jungle-cruise",
+        "rank": 4,
         "date": "2026-12-30"
       },
       "games": {
@@ -3177,11 +3177,11 @@
     },
     "cauliflower": {
       "avatar": "a9dd814fe09f61860dd52b67bddcfbc1.png",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-30",
       "lastAppearance": {
         "game": "jungle-cruise",
-        "rank": 3,
-        "date": "2026-12-01"
+        "rank": 2,
+        "date": "2026-12-30"
       },
       "games": {
         "jungle-cruise": {
@@ -4642,11 +4642,11 @@
       }
     },
     "Naiant": {
-      "avatar": "6d7a2d799f779fc88d1739d39dde5e45.png",
+      "avatar": "104aa6952adeb4e67468b43c373c8fc9.png",
       "lastSeen": "2026-12-30",
       "lastAppearance": {
         "game": "haunted-mansion",
-        "rank": 2,
+        "rank": 1,
         "date": "2026-12-30"
       },
       "games": {
@@ -28846,11 +28846,11 @@
     },
     "Adroit_Antics": {
       "avatar": "61c642d85b6083f3ac1f9ab68d3833cb.png",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-30",
       "lastAppearance": {
-        "game": "jungle-cruise",
-        "rank": 4,
-        "date": "2026-12-25"
+        "game": "haunted-mansion",
+        "rank": 7,
+        "date": "2026-12-30"
       },
       "games": {
         "jungle-cruise": {
@@ -32869,6 +32869,11 @@
           "bestScore": 50521,
           "date": "2026-12-29",
           "rank": 2
+        },
+        "castle-fireworks": {
+          "bestScore": 3256,
+          "date": "2026-12-30",
+          "rank": 3
         }
       }
     },
