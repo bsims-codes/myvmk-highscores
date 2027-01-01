@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2027-01-01",
-  "userCount": 1709,
+  "userCount": 1712,
   "users": {
     "kazino": {
       "avatar": "97dea0d669a7d8a4d519f83c97f0a4c4.png",
@@ -102,11 +102,11 @@
     },
     "Jewelsy": {
       "avatar": "4529382197112503ff0ce772409bdac6.png",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "lastAppearance": {
         "game": "castle-fireworks",
-        "rank": 1,
-        "date": "2026-12-31"
+        "rank": 2,
+        "date": "2027-01-01"
       },
       "games": {
         "castle-fireworks": {
@@ -306,11 +306,11 @@
     },
     "VMKNeec": {
       "avatar": "44c2e9ea2a2b55d2e278681f0dc87171.png",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "lastAppearance": {
         "game": "castle-fireworks",
         "rank": 1,
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       },
       "games": {
         "castle-fireworks": {
@@ -1155,7 +1155,7 @@
       "lastSeen": "2027-01-01",
       "lastAppearance": {
         "game": "haunted-mansion",
-        "rank": 6,
+        "rank": 4,
         "date": "2027-01-01"
       },
       "games": {
@@ -33116,6 +33116,54 @@
         "jungle-cruise": {
           "bestScore": 26158,
           "date": "2026-12-31",
+          "rank": 4
+        }
+      }
+    },
+    "Levany": {
+      "avatar": null,
+      "lastSeen": "2027-01-01",
+      "lastAppearance": {
+        "game": "castle-fireworks",
+        "rank": 5,
+        "date": "2027-01-01"
+      },
+      "games": {
+        "castle-fireworks": {
+          "bestScore": 550,
+          "date": "2027-01-01",
+          "rank": 5
+        }
+      }
+    },
+    "Anna96": {
+      "avatar": null,
+      "lastSeen": "2027-01-01",
+      "lastAppearance": {
+        "game": "castle-fireworks",
+        "rank": 6,
+        "date": "2027-01-01"
+      },
+      "games": {
+        "castle-fireworks": {
+          "bestScore": 171,
+          "date": "2027-01-01",
+          "rank": 6
+        }
+      }
+    },
+    "Guest10152609": {
+      "avatar": null,
+      "lastSeen": "2027-01-01",
+      "lastAppearance": {
+        "game": "jungle-cruise",
+        "rank": 4,
+        "date": "2027-01-01"
+      },
+      "games": {
+        "jungle-cruise": {
+          "bestScore": 34332,
+          "date": "2027-01-01",
           "rank": 4
         }
       }
